@@ -9,4 +9,5 @@ build/
 dist/
 
 # IDE settings
-.vscode
+config.bat
+node_modules
